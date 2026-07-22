@@ -8,6 +8,6 @@ Original image generated specifically for this project with OpenAI's image-gener
 
 All board geometry, player vessels, Rune Wells, fortifications, effect markers, particles, and audio are generated at runtime from original application code using Three.js and the Web Audio API.
 
-## Owner-supplied repository references
+## `docs/readme/*.svg`
 
-The local workspace contained owner-supplied chainsaw image and graph references before implementation. Their subject is unrelated to INKDOM; they are ignored by Git, never copied into `public/`, bundled, displayed, or redistributed by the production application.
+Original static artwork created specifically for this repository. The four SVGs use only embedded vector geometry, gradients, text, and filters; they contain no scripts, external references, or third-party marks.

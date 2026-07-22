@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+  <title id="title">INKDOM word contract gameplay</title>
+  <desc id="desc">A feature illustration showing BEACON assembled from letter tiles, a glowing beacon marking one exact tile on an isometric board, and a precise approved Word Contract with transparent balancing changes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1119"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2e8cb"/>
+      <stop offset="1" stop-color="#d4c397"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#2a2f38"/>
+      <stop offset="1" stop-color="#11151b"/>
+    </linearGradient>
+    <linearGradient id="owned" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#347e75"/>
+      <stop offset="1" stop-color="#163d3d"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="50%" cy="100%" r="70%">
+      <stop stop-color="#d9fff5" stop-opacity=".75"/>
+      <stop offset=".25" stop-color="#60e3ca" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#60e3ca" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".7" fill="#dfc77f" opacity=".08"/>
+    </pattern>
+    <g id="boardTile">
+      <path d="m0 18 76-18 44 28-77 20Z" fill="url(#tile)" stroke="#777062" stroke-opacity=".35"/>
+      <path d="m43 48 77-20v8L43 57Z" fill="#090b10"/>
+      <path d="M0 18 43 48v9L0 27Z" fill="#151920"/>
+      <path d="m36 22 26-6 17 10-26 7Z" fill="none" stroke="#d3bf83" stroke-opacity=".12"/>
+    </g>
+  </defs>
+
+  <rect width="1440" height="560" rx="18" fill="url(#bg)"/>
+  <rect width="1440" height="560" rx="18" fill="url(#dots)"/>
+  <path d="M0 1h1440M0 559h1440" stroke="#dec77e" stroke-opacity=".24"/>
+  <path d="M760 0v560" stroke="#dbc37c" stroke-opacity=".12"/>
+
+  <!-- Left: fantasy becomes board state -->
+  <g transform="translate(58 48)">
+    <text fill="#dfc77f" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2.7">THE ARBITRARY-WORD ENGINE</text>
+    <text x="0" y="48" fill="#f3ebd9" font-family="Georgia, 'Times New Roman', serif" font-size="38">Your word. Your fantasy.</text>
+    <text x="0" y="80" fill="#92958f" font-family="Arial, Helvetica, sans-serif" font-size="14">Compiled into fair, exact, executable game rules.</text>
+
+    <!-- Letter rack -->
+    <g transform="translate(0 108)">
+      <path d="M0 68h368" stroke="#d2b765" stroke-opacity=".35"/>
+      <path d="M10 69h348l-12 9H22Z" fill="#080a0e"/>
+      <g font-family="Georgia, serif" font-size="28" fill="#201b12" text-anchor="middle">
+        <g><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">B</text></g>
+        <g transform="translate(61)"><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">E</text></g>
+        <g transform="translate(122)"><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">A</text></g>
+        <g transform="translate(183)"><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">C</text></g>
+        <g transform="translate(244)"><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">O</text></g>
+        <g transform="translate(305)"><rect width="53" height="61" fill="url(#paper)" stroke="#e9d494"/><rect x="5" y="5" width="43" height="51" fill="none" stroke="#7a6638" stroke-opacity=".35"/><text x="27" y="40">N</text></g>
+      </g>
+      <g transform="translate(383 4)">
+        <rect width="90" height="24" rx="12" fill="#17231f" stroke="#55cdb7" stroke-opacity=".5"/>
+        <text x="45" y="16" text-anchor="middle" fill="#76dec9" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">SPELL · 6</text>
+      </g>
+      <text x="383" y="54" fill="#777b78" font-family="Arial, sans-serif" font-size="11">“Light this route toward</text>
+      <text x="383" y="70" fill="#a7aaa3" font-family="Arial, sans-serif" font-size="11">the central Rune Well.”</text>
+    </g>
+
+    <!-- Isometric mini board -->
+    <g transform="translate(22 240)" filter="url(#shadow)">
+      <g transform="translate(0 42)">
+        <use href="#boardTile" x="0"/><use href="#boardTile" x="78" y="-18"/><use href="#boardTile" x="156" y="-36"/><use href="#boardTile" x="234" y="-54"/><use href="#boardTile" x="312" y="-72"/>
+      </g>
+      <g transform="translate(43 73)">
+        <use href="#boardTile" x="0"/><use href="#boardTile" x="78" y="-18"/><use href="#boardTile" x="156" y="-36"/><use href="#boardTile" x="234" y="-54"/><use href="#boardTile" x="312" y="-72"/>
+      </g>
+      <g transform="translate(86 104)">
+        <use href="#boardTile" x="0"/><use href="#boardTile" x="78" y="-18"/><use href="#boardTile" x="156" y="-36"/><use href="#boardTile" x="234" y="-54"/><use href="#boardTile" x="312" y="-72"/>
+      </g>
+      <g transform="translate(129 135)">
+        <use href="#boardTile" x="0"/><use href="#boardTile" x="78" y="-18"/><use href="#boardTile" x="156" y="-36"/><use href="#boardTile" x="234" y="-54"/><use href="#boardTile" x="312" y="-72"/>
+      </g>
+
+      <!-- One exact public mark -->
+      <path d="m242 61 76-18 44 28-77 20Z" fill="url(#owned)" stroke="#72e6d0" stroke-width="2" stroke-dasharray="5 5"/>
+
+      <!-- Beacon and signal -->
+      <g transform="translate(240 57)" filter="url(#glow)">
+        <path d="M-38-158H38L15-19h-30Z" fill="url(#beam)"/>
+        <ellipse cy="4" rx="30" ry="9" fill="#06100f" opacity=".8"/>
+        <path d="m-15-31 30-7v37l-30 8Z" fill="#172321" stroke="#d7bc6e"/>
+        <path d="m-9-25 4-1v24l-4 1Zm9-2 4-1v24l-4 1Zm9-2 4-1v24l-4 1Z" fill="#b0934e"/>
+        <ellipse cy="-36" rx="19" ry="7" fill="#11211f" stroke="#e0c778"/>
+        <ellipse cy="-36" rx="12" ry="4" fill="#83f3dc"/>
+        <path d="M0-117v78" stroke="#86f8e1" stroke-width="3"/>
+        <circle cy="-119" r="7" fill="#e4fff8"/>
+        <circle cy="-119" r="18" fill="none" stroke="#7cf0da" opacity=".5"/>
+        <circle cy="-119" r="31" fill="none" stroke="#7cf0da" opacity=".2"/>
+      </g>
+      <g transform="translate(456 80)">
+        <path d="M-13 25c1-16 5-25 13-25s12 9 13 25l-5 7H-8Z" fill="#d95f48" stroke="#ff9a80"/>
+        <circle cy="-6" r="8" fill="#e36a50"/>
+        <path d="m-20 34 20-7 20 7L0 41Z" fill="none" stroke="#eb745b" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g transform="translate(0 449)" font-family="Arial, Helvetica, sans-serif">
+      <circle cx="5" cy="-3" r="4" fill="#62d9c2"/>
+      <text x="18" fill="#b6b7b0" font-size="11" letter-spacing="1.2">TARGETS, TIMING &amp; VISUALS STAY SYNCHRONIZED</text>
+    </g>
+  </g>
+
+  <!-- Right: readable exact contract -->
+  <g transform="translate(810 39)" filter="url(#shadow)">
+    <path d="M0 0h562v480l-18 14H18L0 480Z" fill="url(#paper)" stroke="#f8edcc"/>
+    <path d="M10 10h542v462l-14 12H24l-14-12Z" fill="none" stroke="#725d32" stroke-opacity=".28"/>
+    <path d="M0 95h562M0 420h562" stroke="#69552f" stroke-opacity=".25"/>
+    <g transform="translate(32 27)">
+      <text fill="#786237" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.2">WORD CONTRACT · LOCAL REFEREE</text>
+      <text y="41" fill="#241f16" font-family="Georgia, serif" font-size="31">BEACON <tspan fill="#795b28" font-size="21">/ Spell</tspan></text>
+      <g transform="translate(423 8)">
+        <circle cx="32" cy="26" r="27" fill="#a94f3f" opacity=".9"/>
+        <circle cx="32" cy="26" r="20" fill="none" stroke="#59281f" stroke-dasharray="2 3"/>
+        <text x="32" y="23" text-anchor="middle" fill="#2e1813" font-family="Georgia, serif" font-size="9" font-weight="700">LEGAL</text>
+        <text x="32" y="35" text-anchor="middle" fill="#2e1813" font-family="Arial, sans-serif" font-size="7" letter-spacing="1">REV 12</text>
+      </g>
+    </g>
+
+    <g transform="translate(32 122)">
+      <text fill="#7b6436" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.8">ORIGINAL REQUEST</text>
+      <text y="23" fill="#4b4232" font-family="Georgia, serif" font-size="15">“Light a route all the way to the central Well.”</text>
+
+      <g transform="translate(0 52)">
+        <rect width="498" height="82" fill="#fff" fill-opacity=".3" stroke="#846b39" stroke-opacity=".3"/>
+        <path d="M0 0h4v82H0Z" fill="#745724"/>
+        <text x="18" y="22" fill="#765f32" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.8">APPROVED VERSION</text>
+        <text x="18" y="47" fill="#292318" font-family="Georgia, serif" font-size="15">Publicly mark one exact tile with a guiding beacon.</text>
+        <text x="18" y="68" fill="#292318" font-family="Georgia, serif" font-size="15">The mark lasts one round and reveals no private information.</text>
+      </g>
+
+      <g transform="translate(0 158)">
+        <text fill="#7b6436" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.8">WHAT CHANGED</text>
+        <g transform="translate(0 17)" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#504737">
+          <circle cx="5" cy="5" r="4" fill="#bb5a46"/><text x="18" y="9">Board-wide route → one exact public tile</text>
+          <circle cx="5" cy="28" r="4" fill="#bb5a46"/><text x="18" y="32">No ownership change or private information</text>
+          <circle cx="5" cy="51" r="4" fill="#bb5a46"/><text x="18" y="55">Duration limited to one round</text>
+        </g>
+      </g>
+
+      <g transform="translate(0 249)">
+        <path d="M0 0h498v51H0Z" fill="#3a7869" fill-opacity=".12" stroke="#467c70" stroke-opacity=".45"/>
+        <path d="m17 25 7 7 13-16" fill="none" stroke="#347969" stroke-width="3"/>
+        <text x="49" y="20" fill="#315e54" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">WHY THIS FITS</text>
+        <text x="49" y="37" fill="#3e493f" font-family="Arial, sans-serif" font-size="11">A beacon signals one location; every player sees the same mark.</text>
+      </g>
+    </g>
+
+    <g transform="translate(32 441)" font-family="Arial, Helvetica, sans-serif">
+      <rect width="104" height="34" fill="none" stroke="#796642"/>
+      <text x="52" y="22" text-anchor="middle" fill="#5e5036" font-size="9" font-weight="700" letter-spacing="1.2">REVISE</text>
+      <rect x="312" width="186" height="34" fill="#2b2418" stroke="#745b2f"/>
+      <text x="405" y="22" text-anchor="middle" fill="#f0d68d" font-size="9" font-weight="700" letter-spacing="1.4">ACCEPT CONTRACT</text>
+    </g>
+  </g>
+
+  <!-- Flow markers -->
+  <g transform="translate(759 153)">
+    <circle r="15" fill="#101820" stroke="#69d9c4"/>
+    <path d="m-4-5 6 5-6 5m5-5h7" fill="none" stroke="#80ead5" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(759 287)">
+    <circle r="15" fill="#101820" stroke="#d9be70"/>
+    <path d="m-4-5 6 5-6 5m5-5h7" fill="none" stroke="#e7ce82" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(759 421)">
+    <circle r="15" fill="#101820" stroke="#c95e49"/>
+    <path d="m-4-5 6 5-6 5m5-5h7" fill="none" stroke="#e37a63" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+  <title id="title">INKDOM — a territory strategy game where words become reality</title>
+  <desc id="desc">A cinematic dark banner showing a glowing isometric manuscript board, rune wells, player pieces, and floating letter tiles beside the INKDOM title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07090e"/>
+      <stop offset=".55" stop-color="#0d1119"/>
+      <stop offset="1" stop-color="#090a0f"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="74%" cy="46%" r="48%">
+      <stop stop-color="#4ad8c2" stop-opacity=".16"/>
+      <stop offset=".48" stop-color="#173e42" stop-opacity=".08"/>
+      <stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f3df9c"/>
+      <stop offset=".5" stop-color="#d2ae58"/>
+      <stop offset="1" stop-color="#89672d"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#efe4c6"/>
+      <stop offset="1" stop-color="#a58b58"/>
+    </linearGradient>
+    <linearGradient id="inkTile" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#252a33"/>
+      <stop offset="1" stop-color="#11141b"/>
+    </linearGradient>
+    <linearGradient id="tealTile" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#246f69"/>
+      <stop offset="1" stop-color="#153c3d"/>
+    </linearGradient>
+    <linearGradient id="coralTile" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8d493b"/>
+      <stop offset="1" stop-color="#442522"/>
+    </linearGradient>
+    <linearGradient id="violetTile" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5e4a80"/>
+      <stop offset="1" stop-color="#2b263b"/>
+    </linearGradient>
+    <radialGradient id="wellTop">
+      <stop stop-color="#d8fff7"/>
+      <stop offset=".18" stop-color="#65e5ce"/>
+      <stop offset=".54" stop-color="#17655f"/>
+      <stop offset="1" stop-color="#092326"/>
+    </radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="deepShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <pattern id="grain" width="42" height="42" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="8" r=".7" fill="#fff" opacity=".09"/>
+      <circle cx="31" cy="18" r=".5" fill="#fff" opacity=".06"/>
+      <circle cx="19" cy="37" r=".7" fill="#d8b96d" opacity=".08"/>
+    </pattern>
+    <g id="tile">
+      <path d="M0 0 72 0 96 27 24 27Z" fill="url(#inkTile)" stroke="#5e5b50" stroke-opacity=".42"/>
+      <path d="m24 27 72-0 0 8-72 0Z" fill="#080a0f" stroke="#47443c" stroke-opacity=".28"/>
+      <path d="M0 0 24 27v8L0 8Z" fill="#14171d"/>
+      <path d="m30 13 16-6 22 3-3 8-24 3Z" fill="none" stroke="#d8c488" stroke-opacity=".13"/>
+    </g>
+  </defs>
+
+  <rect width="1440" height="520" rx="18" fill="url(#bg)"/>
+  <rect width="1440" height="520" rx="18" fill="url(#aura)"/>
+  <rect width="1440" height="520" rx="18" fill="url(#grain)" opacity=".55"/>
+  <path d="M0 1h1440M0 519h1440" stroke="#d8c078" stroke-opacity=".25"/>
+  <path d="M575 0c-34 100 11 158-29 257-34 84-13 178 34 263" fill="none" stroke="#ceb56d" stroke-opacity=".08"/>
+  <path d="M0 414c207-29 317 48 503-17" fill="none" stroke="#55d8c1" stroke-opacity=".08"/>
+
+  <!-- Brand lockup -->
+  <g transform="translate(78 76)">
+    <rect width="50" height="50" fill="#10141b" stroke="#d9bb67"/>
+    <rect x="5" y="5" width="40" height="40" fill="none" stroke="#d9bb67" stroke-opacity=".2"/>
+    <path d="M14 12h22v6h-7v14h7v6H14v-6h7V18h-7Z" fill="url(#gold)"/>
+    <circle cx="25" cy="25" r="4" fill="#63d9c3"/>
+    <text x="70" y="37" fill="#f2ead7" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="7">INKDOM</text>
+  </g>
+  <g transform="translate(78 176)">
+    <text fill="#f5ecda" font-family="Georgia, 'Times New Roman', serif" font-size="60" letter-spacing="-2">
+      <tspan x="0" y="0">Write the word.</tspan>
+      <tspan x="0" y="67" fill="#dfc77f">Rewrite the world.</tspan>
+    </text>
+    <path d="M0 92h428" stroke="url(#gold)" stroke-width="1"/>
+    <text x="0" y="132" fill="#aba99f" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing=".6">
+      CLAIM TERRITORY  ·  FORGE WORD CONTRACTS  ·  COMMAND THE BOARD
+    </text>
+    <text x="0" y="171" fill="#777a79" font-family="Arial, Helvetica, sans-serif" font-size="13">
+      A deterministic 3D strategy game for 2–6 players.
+    </text>
+  </g>
+
+  <!-- Isometric manuscript board -->
+  <g transform="translate(710 110)" filter="url(#deepShadow)">
+    <path d="M0 90 434 0l259 205-438 118Z" fill="#020306" opacity=".8" transform="translate(10 32)"/>
+    <g transform="skewY(0)">
+      <g transform="translate(0 108)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+      <g transform="translate(24 139)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+      <g transform="translate(48 170)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+      <g transform="translate(72 201)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+      <g transform="translate(96 232)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+      <g transform="translate(120 263)">
+        <use href="#tile" x="0" y="0"/><use href="#tile" x="76" y="-16"/><use href="#tile" x="152" y="-32"/><use href="#tile" x="228" y="-48"/><use href="#tile" x="304" y="-64"/><use href="#tile" x="380" y="-80"/>
+        <use href="#tile" x="456" y="-96"/><use href="#tile" x="532" y="-112"/>
+      </g>
+    </g>
+
+    <!-- Territory overlays -->
+    <path d="m100 139 72-15 24 27-72 16Z" fill="url(#tealTile)" stroke="#67deca" stroke-width="1.5"/>
+    <path d="m124 170 72-15 24 27-72 16Z" fill="url(#tealTile)" stroke="#67deca" stroke-width="1.5"/>
+    <path d="m200 154 72-15 24 27-72 16Z" fill="url(#tealTile)" stroke="#67deca" stroke-width="1.5"/>
+    <path d="m480 43 72-15 24 27-72 16Z" fill="url(#coralTile)" stroke="#ef8067" stroke-width="1.5"/>
+    <path d="m504 74 72-15 24 27-72 16Z" fill="url(#coralTile)" stroke="#ef8067" stroke-width="1.5"/>
+    <path d="m428 90 72-15 24 27-72 16Z" fill="url(#coralTile)" stroke="#ef8067" stroke-width="1.5"/>
+    <path d="m352 106 72-15 24 27-72 16Z" fill="url(#violetTile)" stroke="#ae8ae2"/>
+
+    <!-- Supply line -->
+    <path d="M143 154 239 166 390 121" fill="none" stroke="#6de4cf" stroke-width="2" stroke-dasharray="4 6" opacity=".6"/>
+
+    <!-- Rune wells -->
+    <g transform="translate(365 72)" filter="url(#softGlow)">
+      <ellipse cx="0" cy="43" rx="29" ry="10" fill="#020609" opacity=".7"/>
+      <path d="m-18 6 36-7v40l-36 7Z" fill="#111921" stroke="#b7974e"/>
+      <path d="m-12 11 5-1v28l-5 1Zm12-3 5-1v28l-5 1Zm12-2 4-1v28l-4 1Z" fill="#8b713b"/>
+      <ellipse cy="3" rx="22" ry="8" fill="#10161e" stroke="#d5b963" stroke-width="2"/>
+      <ellipse cy="3" rx="15" ry="5" fill="url(#wellTop)"/>
+      <path d="M0-37V2" stroke="#7cf7df" stroke-width="3" opacity=".8"/>
+      <path d="M-8-16 0-34l8 18" fill="none" stroke="#d9fff7"/>
+    </g>
+    <g transform="translate(615 111) scale(.75)" filter="url(#softGlow)">
+      <path d="m-18 6 36-7v40l-36 7Z" fill="#111921" stroke="#b7974e"/>
+      <ellipse cy="3" rx="22" ry="8" fill="#10161e" stroke="#d5b963" stroke-width="2"/>
+      <ellipse cy="3" rx="15" ry="5" fill="url(#wellTop)"/>
+      <path d="M0-28V2" stroke="#7cf7df" stroke-width="3"/>
+    </g>
+
+    <!-- Player pawns -->
+    <g transform="translate(145 127)">
+      <ellipse cy="31" rx="24" ry="8" fill="#000" opacity=".55"/>
+      <path d="M-13 24c1-15 5-24 13-24s12 9 13 24l-5 7H-8Z" fill="#4bcbb6" stroke="#a4f2e3"/>
+      <circle cy="-6" r="8" fill="#d4b968"/>
+      <path d="M-9-7 0-17 9-7Z" fill="#b69540"/>
+      <path d="m-22 33 22-7 22 7L0 41Z" fill="none" stroke="#6fe8d2" stroke-width="3"/>
+    </g>
+    <g transform="translate(529 53)">
+      <ellipse cy="31" rx="24" ry="8" fill="#000" opacity=".55"/>
+      <path d="M-13 24c1-15 5-24 13-24s12 9 13 24l-5 7H-8Z" fill="#d95f48" stroke="#ffac91"/>
+      <circle cy="-6" r="8" fill="#e5684e"/>
+      <path d="m-22 33 22-7 22 7L0 41Z" fill="none" stroke="#f07b62" stroke-width="3"/>
+    </g>
+    <g transform="translate(378 144) scale(.8)">
+      <ellipse cy="31" rx="24" ry="8" fill="#000" opacity=".55"/>
+      <path d="M-13 24c1-15 5-24 13-24s12 9 13 24l-5 7H-8Z" fill="#70569c" stroke="#c2a8f2"/>
+      <circle cy="-6" r="8" fill="#8e74b6"/>
+    </g>
+
+    <!-- Wall spell -->
+    <g transform="translate(268 129)">
+      <path d="m-20 7 70-15v-38l-70 15Z" fill="url(#paper)" stroke="#f0dfae"/>
+      <path d="m-7-25 6-1m10-2 20-4M-5-15l29-6M-4-5l18-4" stroke="#32291c" stroke-width="2" opacity=".7"/>
+      <path d="m-20 7 6 7 70-15-6-7Z" fill="#675333"/>
+    </g>
+
+    <!-- Floating letter tiles -->
+    <g transform="translate(62 49) rotate(-8)">
+      <rect width="44" height="51" fill="url(#paper)" stroke="#f1dda1"/>
+      <rect x="4" y="4" width="36" height="43" fill="none" stroke="#3e3322" stroke-opacity=".3"/>
+      <text x="22" y="34" text-anchor="middle" fill="#1b1811" font-family="Georgia, serif" font-size="25">W</text>
+    </g>
+    <g transform="translate(615 5) rotate(11)">
+      <rect width="40" height="47" fill="url(#paper)" stroke="#f1dda1"/>
+      <text x="20" y="31" text-anchor="middle" fill="#1b1811" font-family="Georgia, serif" font-size="23">D</text>
+    </g>
+  </g>
+
+  <!-- Footer metadata -->
+  <g transform="translate(78 465)" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.5">
+    <circle cx="5" cy="-4" r="4" fill="#61d8c2"/>
+    <text x="18" fill="#a7aaa5">PLAYABLE OFFLINE</text>
+    <path d="M160-4h32" stroke="#d6bc70" stroke-opacity=".4"/>
+    <circle cx="211" cy="-4" r="4" fill="#dfc77f"/>
+    <text x="224" fill="#a7aaa5">SAFE WORD CONTRACTS</text>
+    <path d="M398-4h32" stroke="#d6bc70" stroke-opacity=".4"/>
+    <circle cx="449" cy="-4" r="4" fill="#dc6c55"/>
+    <text x="462" fill="#a7aaa5">PRIVATE ROOMS</text>
+  </g>
+</svg>

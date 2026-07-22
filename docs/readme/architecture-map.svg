@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+  <title id="title">INKDOM authoritative architecture</title>
+  <desc id="desc">A flow diagram from player interface through a validated intent gate and deterministic rules engine into canonical game state. Optional AI and Firebase adapters sit outside authority and cannot directly modify rules or state.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1118"/><stop offset="1" stop-color="#07090e"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efd78e"/><stop offset="1" stop-color="#9a7432"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77ead4"/><stop offset="1" stop-color="#26766d"/></linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grain" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r=".6" fill="#fff" opacity=".06"/><circle cx="24" cy="22" r=".5" fill="#d9be70" opacity=".07"/></pattern>
+    <marker id="arrowGold" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#d9bf73"/></marker>
+    <marker id="arrowTeal" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#5bd6bf"/></marker>
+  </defs>
+  <rect width="1440" height="430" rx="18" fill="url(#bg)"/>
+  <rect width="1440" height="430" rx="18" fill="url(#grain)"/>
+  <path d="M0 1h1440M0 429h1440" stroke="#d8bf75" stroke-opacity=".22"/>
+
+  <g transform="translate(62 42)" font-family="Arial, Helvetica, sans-serif">
+    <text fill="#dfc77f" font-size="10" font-weight="700" letter-spacing="2.4">ARCHITECTURE · AUTHORITY BOUNDARIES</text>
+    <text y="41" fill="#f0e8d5" font-family="Georgia, 'Times New Roman', serif" font-size="31">Creativity at the edges. Certainty at the core.</text>
+    <text y="68" fill="#8e928e" font-size="13">Every move, roll, contract, effect, and victory passes through one deterministic path.</text>
+  </g>
+
+  <!-- Central authoritative path -->
+  <g transform="translate(52 164)" font-family="Arial, Helvetica, sans-serif">
+    <!-- UI -->
+    <g>
+      <rect width="252" height="148" fill="#121720" stroke="#d7c17c" stroke-opacity=".3"/>
+      <path d="M0 0h5v148H0Z" fill="#d4b967"/>
+      <text x="22" y="27" fill="#7c807d" font-size="9" font-weight="700" letter-spacing="1.7">01 · PLAYER SURFACE</text>
+      <g transform="translate(22 49)">
+        <rect width="74" height="49" fill="#090c12" stroke="#6c6b61"/>
+        <path d="M8 35 31 18l16 9 19-16" fill="none" stroke="#62d9c2" stroke-width="2"/>
+        <circle cx="31" cy="18" r="4" fill="#e26a52"/>
+        <path d="M94 8h114M94 26h88M94 44h101" stroke="#827e70" stroke-width="4" stroke-linecap="square" opacity=".5"/>
+      </g>
+      <text x="22" y="123" fill="#eee6d3" font-family="Georgia, serif" font-size="18">React + 3D board</text>
+      <text x="22" y="140" fill="#858984" font-size="9">INPUT · PREVIEW · ACCESSIBILITY</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M267 74h72" stroke="#d9bf73" stroke-width="2" marker-end="url(#arrowGold)"/>
+    <text x="303" y="59" text-anchor="middle" fill="#7e817d" font-size="8" letter-spacing="1">INTENT</text>
+
+    <!-- Gate -->
+    <g transform="translate(353)">
+      <rect width="252" height="148" fill="#151a21" stroke="#d7c17c" stroke-opacity=".46"/>
+      <path d="M0 0h5v148H0Z" fill="#d4b967"/>
+      <text x="22" y="27" fill="#9c8650" font-size="9" font-weight="700" letter-spacing="1.7">02 · TRUST GATE</text>
+      <g transform="translate(126 73)">
+        <path d="M0-32 28-18v23c0 20-12 34-28 42C-16 39-28 25-28 5v-23Z" fill="#292318" stroke="url(#gold)" stroke-width="2"/>
+        <path d="m-10 4 8 8L13-8" fill="none" stroke="#f0d68a" stroke-width="3"/>
+      </g>
+      <text x="22" y="123" fill="#eee6d3" font-family="Georgia, serif" font-size="18">Intent validation</text>
+      <text x="22" y="140" fill="#858984" font-size="9">ACTOR · REVISION · TARGET · DUPLICATE</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M620 74h72" stroke="#d9bf73" stroke-width="2" marker-end="url(#arrowGold)"/>
+    <text x="656" y="59" text-anchor="middle" fill="#7e817d" font-size="8" letter-spacing="1">LEGAL</text>
+
+    <!-- Engine -->
+    <g transform="translate(706)">
+      <rect width="252" height="148" fill="#13201f" stroke="#61d7c1" stroke-opacity=".56"/>
+      <path d="M0 0h5v148H0Z" fill="#5bd6bf"/>
+      <text x="22" y="27" fill="#5fd3bd" font-size="9" font-weight="700" letter-spacing="1.7">03 · FINAL AUTHORITY</text>
+      <g transform="translate(126 72)" filter="url(#glow)">
+        <circle r="34" fill="#0c1717" stroke="#5bd6bf"/>
+        <circle r="19" fill="none" stroke="#5bd6bf" stroke-dasharray="5 5"/>
+        <circle r="6" fill="#cffff6"/>
+        <path d="M0-29v10M0 19v10M-29 0h10M19 0h10M-20-20l7 7m26 26 7 7m0-40-7 7m-26 26-7 7" stroke="#86ead7" stroke-width="2"/>
+      </g>
+      <text x="22" y="123" fill="#f0e8d6" font-family="Georgia, serif" font-size="18">Deterministic engine</text>
+      <text x="22" y="140" fill="#83a69f" font-size="9">RULES · RNG · EFFECTS · VICTORY</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M973 74h72" stroke="#5bd6bf" stroke-width="2" marker-end="url(#arrowTeal)"/>
+    <text x="1009" y="59" text-anchor="middle" fill="#6ba99e" font-size="8" letter-spacing="1">REDUCE</text>
+
+    <!-- State -->
+    <g transform="translate(1059)">
+      <rect width="252" height="148" fill="#12191e" stroke="#61d7c1" stroke-opacity=".36"/>
+      <path d="M0 0h5v148H0Z" fill="#5bd6bf"/>
+      <text x="22" y="27" fill="#5fd3bd" font-size="9" font-weight="700" letter-spacing="1.7">04 · SOURCE OF TRUTH</text>
+      <g transform="translate(126 67)">
+        <ellipse cy="-20" rx="36" ry="12" fill="#254e49" stroke="#79e4cf"/>
+        <path d="M-36-20V20c0 7 16 12 36 12s36-5 36-12v-40M-36 0c0 7 16 12 36 12S36 7 36 0" fill="#102321" stroke="#5dccb8"/>
+        <path d="M-36-20c0 7 16 12 36 12s36-5 36-12" fill="none" stroke="#b9fff1"/>
+      </g>
+      <text x="22" y="123" fill="#f0e8d6" font-family="Georgia, serif" font-size="18">Canonical state</text>
+      <text x="22" y="140" fill="#83a69f" font-size="9">VERSIONED · SERIALIZABLE · REPLAYABLE</text>
+    </g>
+  </g>
+
+  <!-- Optional, non-authoritative adapters -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(760 34)">
+      <rect width="235" height="72" fill="#10141b" stroke="#a1834b" stroke-dasharray="5 5"/>
+      <circle cx="37" cy="36" r="19" fill="#252116" stroke="#d6bc71"/>
+      <path d="M27 38c5-14 15-14 20 0M31 30h12" fill="none" stroke="#ebd083" stroke-width="2"/>
+      <text x="69" y="28" fill="#e8dfca" font-family="Georgia, serif" font-size="15">Optional AI adapter</text>
+      <text x="69" y="48" fill="#848781" font-size="9">PROSE + WHITELISTED VISUAL TOKENS</text>
+    </g>
+    <path d="M878 106v44h-46v14" fill="none" stroke="#9a8050" stroke-dasharray="5 6" marker-end="url(#arrowGold)"/>
+
+    <g transform="translate(1082 34)">
+      <rect width="235" height="72" fill="#10141b" stroke="#4c9d90" stroke-dasharray="5 5"/>
+      <circle cx="37" cy="36" r="19" fill="#132421" stroke="#59d2bc"/>
+      <path d="M27 33h20v13H27Zm4-8h12v8H31Z" fill="none" stroke="#77e0cc" stroke-width="2"/>
+      <text x="69" y="28" fill="#e8dfca" font-family="Georgia, serif" font-size="15">Optional Firebase</text>
+      <text x="69" y="48" fill="#848781" font-size="9">PRESENCE + CONSTRAINED INTENTS</text>
+    </g>
+    <path d="M1200 106v44h-888v14" fill="none" stroke="#4e9f91" stroke-dasharray="5 6" marker-end="url(#arrowTeal)"/>
+
+    <g transform="translate(412 345)">
+      <path d="M0 0h616" stroke="#6c716e" stroke-opacity=".35"/>
+      <circle cx="9" cy="30" r="5" fill="#d9bd70"/>
+      <text x="23" y="34" fill="#9c9f99" font-size="11">AI interprets; it never executes code or invents mechanics.</text>
+      <circle cx="333" cy="30" r="5" fill="#5bd6bf"/>
+      <text x="347" y="34" fill="#9c9f99" font-size="11">Remote clients submit intent; the host commits state.</text>
+    </g>
+  </g>
+</svg>
