@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.firebase
+
+# Owner-supplied workspace references; not part of the INKDOM release.
+/INKDOM_Kimi_K3_Master_Prompt_3D_Enhanced.txt
+/ass.txt
+/chainsaw_node_graph_clean_transparent.svg
+/chainsaw_node_graph_with_edges.svg
+/untitled.png

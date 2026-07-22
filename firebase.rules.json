@@ -1,0 +1,32 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "auth != null && (data.child('status').val() === 'lobby' || data.child('members').child(auth.uid).exists())",
+        ".write": "auth != null && ((!data.exists() && newData.child('hostUid').val() === auth.uid && $code.matches(/^[A-Z2-9]{6}$/)) || (data.child('hostUid').val() === auth.uid))",
+        ".validate": "newData.hasChildren(['code','hostUid','hostSessionId','status','maxPlayers','hostMode','locked','createdAt','expiresAt','members']) && newData.child('code').val() === $code && newData.child('status').val().matches(/^(lobby|playing|paused)$/) && newData.child('maxPlayers').isNumber() && newData.child('maxPlayers').val() >= 2 && newData.child('maxPlayers').val() <= 6 && newData.child('hostMode').val().matches(/^(fallback|provider|human)$/)",
+        "members": {
+          "$uid": {
+            ".write": "auth != null && (auth.uid === $uid || data.parent().parent().child('hostUid').val() === auth.uid)",
+            ".validate": "newData.hasChildren(['uid','name','seat','ready','connected','joinedAt']) && newData.child('uid').val() === $uid && newData.child('name').isString() && newData.child('name').val().length <= 24 && newData.child('seat').isNumber() && newData.child('seat').val() >= 0 && newData.child('seat').val() < 6 && newData.child('ready').isBoolean() && newData.child('connected').isBoolean()"
+          }
+        },
+        "canonical": {
+          ".write": "auth != null && data.parent().child('hostUid').val() === auth.uid",
+          ".validate": "newData.hasChildren(['schemaVersion','id','revision','board','players','phase']) && newData.child('schemaVersion').val() === 1 && newData.child('revision').isNumber() && (!data.exists() || newData.child('revision').val() >= data.child('revision').val())"
+        },
+        "intents": {
+          "$uid": {
+            "$intentId": {
+              ".write": "auth != null && ((auth.uid === $uid && data.parent().parent().parent().child('members').child(auth.uid).exists()) || data.parent().parent().parent().child('hostUid').val() === auth.uid)",
+              ".validate": "newData.hasChildren(['id','revision','playerId','type','submittedAt','uid']) && newData.child('uid').val() === auth.uid && newData.child('id').isString() && newData.child('id').val().length <= 80 && newData.child('revision').isNumber() && newData.child('type').val().matches(/^(move|focus|proposeWord|acceptContract|withdrawContract|skipWord|endTurn)$/)"
+            }
+          }
+        },
+        "$other": { ".validate": "$other.matches(/^(code|hostUid|hostSessionId|status|maxPlayers|hostMode|locked|createdAt|expiresAt|members|canonical|intents)$/)" }
+      }
+    }
+  }
+}
